@@ -1,0 +1,21 @@
+{
+  "incidents": [
+    {
+      "location": "ТЦ Галерея",
+      "type": "Бомба",
+      "level": "High",
+      "status": "Открыт",
+      "reporter": "Иванов И. И.",
+      "id": "nfoZoqYl8pk"
+    },
+    {
+      "location": "НГТУ 2 корпус",
+      "type": "Элтех не приняли",
+      "level": "Low",
+      "status": "Открыт",
+      "reporter": "Морозов П. В.",
+      "id": "HCCstkz1LHM"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
